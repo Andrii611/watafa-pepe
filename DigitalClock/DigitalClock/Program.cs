@@ -32,7 +32,7 @@ namespace DigitalClock
                 //kuvab praeguse kellaaja konsoolis
                 Console.Write(time);
                 //peatab programmi töö 1 sekundiks
-                Thread.Sleep(1000);
+                Thread.Sleep(1000); 
              }
         }
     }
